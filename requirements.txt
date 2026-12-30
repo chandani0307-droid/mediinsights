@@ -1,4 +1,4 @@
 pandas
 streamlit
 plotly
-scikit-learn>=1.6
+scikit-learn==1.8.0
